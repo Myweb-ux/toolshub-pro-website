@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="ToolsHub Pro — useful online tools for images, PDFs, text, developers and everyday calculations.">
+  <title>ToolsHub Pro — All your tools in one place</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-view="home">
+        <span class="brand-mark"><i class="bi bi-grid-1x2-fill"></i></span>
+        <span>ToolsHub Pro<small>TOOLS FOR EVERY TASK</small></span>
+      </a>
+      <div class="sidebar-label">WORKSPACE</div>
+      <nav class="side-nav">
+        <a href="#" class="nav-link active" data-view="home"><i class="bi bi-house-door"></i> Overview</a>
+        <a href="#" class="nav-link" data-view="all"><i class="bi bi-grid"></i> All tools <span class="nav-count">30</span></a>
+        <a href="#" class="nav-link" data-view="favorites"><i class="bi bi-heart"></i> Favorites</a>
+        <a href="#" class="nav-link" data-view="history"><i class="bi bi-clock-history"></i> Recently used</a>
+      </nav>
+      <div class="sidebar-label mt-4">CATEGORIES</div>
+      <nav class="side-nav category-nav">
+        <a href="#" class="nav-link" data-category="Image"><span class="category-dot dot-image"></span> Image tools <span>6</span></a>
+        <a href="#" class="nav-link" data-category="PDF"><span class="category-dot dot-pdf"></span> PDF tools <span>6</span></a>
+        <a href="#" class="nav-link" data-category="Text"><span class="category-dot dot-text"></span> Text tools <span>6</span></a>
+        <a href="#" class="nav-link" data-category="Developer"><span class="category-dot dot-dev"></span> Developer tools <span>6</span></a>
+        <a href="#" class="nav-link" data-category="Calculators"><span class="category-dot dot-calc"></span> Calculators <span>6</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-ad-note"><i class="bi bi-megaphone"></i><strong>Support this free toolkit</strong><small>Discreet banner ads help keep these tools available.</small></div>
+        <a href="#" class="nav-link" data-view="settings"><i class="bi bi-gear"></i> Settings</a>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-button mobile-menu" id="menuToggle" aria-label="Open menu"><i class="bi bi-list"></i></button>
+        <div class="breadcrumb-text"><span>Workspace</span><i class="bi bi-chevron-right"></i><strong id="pageCrumb">Overview</strong></div>
+        <div class="top-actions">
+          <button class="icon-button" id="themeToggle" title="Toggle theme"><i class="bi bi-moon-stars"></i></button>
+          <div class="avatar">TH</div>
+        </div>
+      </header>
+
+      <section class="content-wrap">
+        <div id="homeView" class="view-section">
+          <section class="hero-panel">
+            <div class="hero-copy">
+              <div class="eyebrow"><span class="live-dot"></span> YOUR EVERYDAY DIGITAL TOOLKIT</div>
+              <h1>Get things done.<br><span>Without the busywork.</span></h1>
+              <p>Simple, powerful tools for your files, text, calculations and code — all in one place.</p>
+              <div class="hero-search">
+                <i class="bi bi-search"></i>
+                <input id="heroSearch" type="search" placeholder="What do you need to do today?">
+                <kbd>Enter</kbd>
+              </div>
+              <div class="hero-meta"><span><i class="bi bi-check-circle-fill"></i> 30 useful tools</span><span><i class="bi bi-lightning-charge-fill"></i> Fast & easy</span><span><i class="bi bi-shield-check"></i> Files processed in your browser for supported tools</span></div>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+              <div class="floating-card card-main"><i class="bi bi-magic"></i><span>All tools</span><strong>One workspace</strong></div>
+              <div class="floating-card card-small card-img"><i class="bi bi-image"></i></div>
+              <div class="floating-card card-small card-pdf"><i class="bi bi-file-earmark-pdf"></i></div>
+              <div class="floating-card card-small card-code"><i class="bi bi-braces"></i></div>
+              <div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+            </div>
+          </section>
+
+          <div class="section-heading">
+            <div><div class="eyebrow muted-eyebrow">QUICK ACCESS</div><h2>Popular tools</h2><p>Jump straight into the tools people reach for most.</p></div>
+            <button class="text-link" data-view="all">View all tools <i class="bi bi-arrow-up-right"></i></button>
+          </div>
+          <div class="tool-grid popular-grid" id="popularGrid"></div>
+
+          <div class="ad-placeholder" id="adPlaceholder"><span class="ad-label">ADVERTISEMENT</span><i class="bi bi-megaphone"></i><div><strong>Ad space</strong><small>Reserved space for a small, non-intrusive website banner advertisement.</small></div><span class="ad-size">Responsive banner</span></div>
+
+          <div class="section-heading category-heading">
+            <div><div class="eyebrow muted-eyebrow">EXPLORE BY TYPE</div><h2>Browse categories</h2><p>Find the right tool for the job.</p></div>
+          </div>
+          <div class="category-cards">
+            <button class="category-card" data-category="Image"><span class="cat-icon cat-image"><i class="bi bi-image"></i></span><span><strong>Image tools</strong><small>Compress, resize, convert and more</small></span><b>06 <i class="bi bi-arrow-up-right"></i></b></button>
+            <button class="category-card" data-category="PDF"><span class="cat-icon cat-pdf"><i class="bi bi-file-earmark-pdf"></i></span><span><strong>PDF tools</strong><small>Manage and convert PDF files</small></span><b>06 <i class="bi bi-arrow-up-right"></i></b></button>
+            <button class="category-card" data-category="Text"><span class="cat-icon cat-text"><i class="bi bi-text-paragraph"></i></span><span><strong>Text tools</strong><small>Clean, count and transform text</small></span><b>06 <i class="bi bi-arrow-up-right"></i></b></button>
+            <button class="category-card" data-category="Developer"><span class="cat-icon cat-dev"><i class="bi bi-code-slash"></i></span><span><strong>Developer tools</strong><small>Format, validate and encode code</small></span><b>06 <i class="bi bi-arrow-up-right"></i></b></button>
+            <button class="category-card" data-category="Calculators"><span class="cat-icon cat-calc"><i class="bi bi-calculator"></i></span><span><strong>Calculators</strong><small>Quick answers for everyday maths</small></span><b>06 <i class="bi bi-arrow-up-right"></i></b></button>
+          </div>
+          <div class="bottom-note"><i class="bi bi-lock"></i> Your files stay on your device when using browser-based tools. <span>Learn about privacy</span></div>
+        </div>
+
+        <div id="toolsView" class="view-section d-none">
+          <div class="page-title-row"><div><div class="eyebrow muted-eyebrow">TOOL LIBRARY</div><h1 id="toolsTitle">All tools</h1><p id="toolsSubtitle">Explore the complete collection of utilities.</p></div><div class="library-search"><i class="bi bi-search"></i><input id="librarySearch" type="search" placeholder="Search tools..."></div></div>
+          <div class="filter-row" id="filterRow"><button class="filter-chip active" data-filter="All">All tools <span>30</span></button><button class="filter-chip" data-filter="Image">Image</button><button class="filter-chip" data-filter="PDF">PDF</button><button class="filter-chip" data-filter="Text">Text</button><button class="filter-chip" data-filter="Developer">Developer</button><button class="filter-chip" data-filter="Calculators">Calculators</button></div>
+          <div class="tool-grid library-grid" id="allToolsGrid"></div>
+          <div class="empty-state d-none" id="emptyState"><i class="bi bi-search"></i><h3>No tools found</h3><p>Try another search term or category.</p></div>
+        </div>
+
+
+        <div id="favoritesView" class="view-section d-none"><div class="page-title-row"><div><div class="eyebrow muted-eyebrow">YOUR SHORTLIST</div><h1>Favorites</h1><p>Your go-to tools, all in one place.</p></div></div><div class="tool-grid" id="favoritesGrid"></div><div class="empty-state" id="favoritesEmpty"><i class="bi bi-heart"></i><h3>No favorites yet</h3><p>Tap the heart on any tool to save it here.</p></div></div>
+        <div id="historyView" class="view-section d-none"><div class="page-title-row"><div><div class="eyebrow muted-eyebrow">YOUR ACTIVITY</div><h1>Recently used</h1><p>Pick up where you left off.</p></div><button class="btn btn-sm btn-light-outline" id="clearHistory">Clear history</button></div><div class="tool-grid" id="historyGrid"></div><div class="empty-state" id="historyEmpty"><i class="bi bi-clock-history"></i><h3>No recent activity</h3><p>Tools you open will appear here.</p></div></div>
+        <div id="settingsView" class="view-section d-none"><div class="page-title-row"><div><div class="eyebrow muted-eyebrow">PREFERENCES</div><h1>Settings</h1><p>Make ToolsHub feel right for you.</p></div></div><div class="settings-card"><div><strong>Appearance</strong><small>Choose your preferred interface theme.</small></div><div class="theme-choice"><button id="lightChoice" class="btn btn-sm btn-light-outline">Light</button><button id="darkChoice" class="btn btn-sm btn-light-outline">Dark</button></div></div><div class="settings-card"><div><strong>About ToolsHub Pro</strong><small>Version 1.0.0 · A collection of practical online tools.</small></div><i class="bi bi-grid-1x2 fs-4 text-primary"></i></div><div class="settings-card"><div><strong>Privacy note</strong><small>Supported file-processing tools run locally in your browser. This preview does not upload your selected files to a server.</small></div><i class="bi bi-shield-lock fs-4 text-success"></i></div></div>
+      </section>
+      <footer class="app-footer"><span>© 2026 ToolsHub Pro</span><span>Made to make everyday work easier.</span><a href="privacy-policy.html">Privacy</a></footer>
+    </main>
+  </div>
+
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+  <div class="toast-container position-fixed bottom-0 end-0 p-3"><div id="appToast" class="toast text-bg-dark border-0" role="status"><div class="d-flex"><div class="toast-body" id="toastMessage">Done</div><button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button></div></div></div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.2/dist/jspdf.umd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
